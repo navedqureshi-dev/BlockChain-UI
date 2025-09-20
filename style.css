@@ -1,0 +1,160 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Helvetica Neue', sans-serif;
+    color: black;
+    overflow-x: hidden;
+}
+.flex{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.header-section{
+    height: 65px;
+    width: 100%;
+    padding: 0px 50px;
+    .header-navbar{
+        height: 100%;
+        width: 100%;
+        padding: 0px 30px;
+        justify-content: space-between;
+        .logo-container{
+            height: 100%;
+            gap: 10px;
+            justify-content: space-between;
+            span{
+                font-size: 16px;
+                font-weight: 600;
+                line-height: 20px;
+            }
+        }
+        .menu-links{
+            height: 100%;
+            .menu-item{
+                list-style: none;
+                padding: 5px 40px;
+                .menu-text{
+                    font-size: 14px;
+                    font-weight: 500;
+                    min-width: 60px;
+                    letter-spacing: 0.6px;
+                }
+            }
+        }
+        .auth-buttons{
+            height: 100%;
+            max-width: 40px;
+            .login-btn{
+                height: 60%;
+            }
+            button{
+                background-color: transparent;
+                border-radius: 5px;
+                outline: 1px  black;
+                padding: 10px;
+                .login-text{
+                    font-size: 15px;
+                    font-weight: 500;
+                    min-width: 60px;
+                    letter-spacing: 0.6px;
+                }
+            }
+        }
+
+    }
+}
+ main{
+    height: 600px;
+    width: 100%;
+    position: relative;
+     .hero-container{
+        height: 320px;
+        width: 100%;
+        justify-content: space-around;
+        .hero-content{
+            padding-top: 30px;
+            height: 80%;
+            width: 80%;
+            flex-direction: column;
+            text-align: center;
+            gap: 20px;
+            justify-content: space-between;
+            .hero-title{
+                flex-direction: column;
+                text-align: center;
+                max-width: 500px;
+                .title-text{
+                    font-size: 48px;
+                    font-weight: 600;
+                }
+            }
+            .hero-subtitle{
+                width: 350px;
+                height: 35px;
+                text-align: center;
+                p{
+                    font-size: 14px;
+                    font-weight: 400;
+                    padding: 0px 5px;
+                }
+            }
+            .cta-buttons{
+                gap: 30px;
+                .buttons{
+                    height: 50px;
+                    width: 150px;
+                    border-radius: 5px;
+                    font-size: 14px;
+                    font-weight: 400;
+                    cursor: pointer;
+                }
+                .btn-dark{
+                    background-color: black;
+                    color: white;
+                }
+                .btn-light{
+                    background-color: transparent;
+                    color: black;
+                    border: 1px solid black;
+                }
+                .btn-light:hover{
+                    color: white;
+                    background-color: black;
+                }
+                .btn-dark:hover{
+                    background-color: transparent;
+                    color: black;
+                    border: 1px solid black;
+                }
+            }
+            
+        }
+    } 
+    .hero-image{
+        bottom: 0;
+        position: absolute;
+        height: 280px;
+        width: 80%;
+        left: 100px;
+        background-image: url(./main-removebg-preview.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    } 
+    .img-left{
+        position: absolute;
+        left: 0;
+        top: 25px;
+    }
+    .img-right{
+        position: absolute;
+        right: 0;
+        top: 25px;
+
+    }
+}
+
